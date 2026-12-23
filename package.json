@@ -14,7 +14,7 @@
     "@openzeppelin/contracts": "^4.2.0",
     "axios": "^0.21.1",
     "chai": "^4.3.4",
-    "ethereum-waffle": "^3.4.0",
+    "ethereum-waffle": "^4.0.10",
     "ethers": "^5.4.2",
     "hardhat": "^2.5.0",
     "ipfs-http-client": "^51.0.0",
